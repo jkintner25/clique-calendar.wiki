@@ -7,7 +7,7 @@
 | id              | False     |    int      |  PK(SERIAL) |    N/A      |
 | username        | False     | string(30)  |     N/A     |    NO       |
 | email           | False     | string(255) |     N/A     |    NO       |
-| hashed password | False     | string(255) |     N/A     |    NO       |
+| hashedPassword | False     | string(255) |     N/A     |    NO       |
 
 ### Calendars
 | Calendars       | Nullable? | DataType    |    Key?     | Default Val |
