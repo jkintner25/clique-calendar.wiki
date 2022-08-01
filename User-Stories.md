@@ -1,6 +1,6 @@
 ## Users
 As a new or existing user...
-* I'd like to be able to **__create__** an account so that all of my unique data is stored safely.
+* I'd like to be able to __create__ an account so that all of my unique data is stored safely.
 * I want to **read** events and calendars that have been shared with me by other users.
 * I would like to **update** my user info.
 * I'd like to be able to **delete** my account if I decide I no longer want to use this app.
